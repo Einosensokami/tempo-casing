@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8ea4c4"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c3474a"/>
+    </marker>
+    <style>
+      .box { fill: #0e1524; stroke: #3a4a66; stroke-width: 2; }
+      .box.hi { stroke: #ecb842; stroke-width: 3; }
+      .t  { font-family: "Noto Sans TC","Microsoft JhengHei",sans-serif; }
+      .h  { font-family: "Noto Sans TC","Microsoft JhengHei",sans-serif; fill: #ffd59a; font-size: 21px; font-weight: 700; }
+      .s  { font-family: "Noto Sans TC","Microsoft JhengHei",sans-serif; fill: #a9bfd8; font-size: 15px; }
+      .l  { font-family: "Noto Sans TC","Microsoft JhengHei",sans-serif; fill: #8ea4c4; font-size: 14px; }
+      .e  { stroke: #8ea4c4; stroke-width: 2; fill: none; marker-end: url(#a); }
+      .er { stroke: #c3474a; stroke-width: 2; fill: none; marker-end: url(#ar); stroke-dasharray: 7 5; }
+    </style>
+  </defs>
+
+  <rect width="1180" height="760" fill="#05070d"/>
+  <text class="t" x="590" y="46" text-anchor="middle" font-size="27" font-weight="700" fill="#ffd59a">Tempo Casing: 平安夜 — 五種狀態流程</text>
+  <text class="s" x="590" y="74" text-anchor="middle">每一道指令，都落在拍子上</text>
+
+  <!-- 1 開始 -->
+  <rect class="box hi" x="60" y="130" width="250" height="150" rx="14"/>
+  <text class="h" x="185" y="168" text-anchor="middle">① 開始 Start</text>
+  <text class="s" x="185" y="200" text-anchor="middle">標題畫面</text>
+  <text class="l" x="185" y="226" text-anchor="middle">新遊戲／繼續遊戲</text>
+  <text class="l" x="185" y="248" text-anchor="middle">讀取存檔／離開</text>
+
+  <!-- 2 操作 -->
+  <rect class="box" x="420" y="130" width="330" height="230" rx="14"/>
+  <text class="h" x="585" y="168" text-anchor="middle">② 操作 Operation</text>
+  <text class="s" x="585" y="198" text-anchor="middle">探索：方向鍵移動，空白鍵互動</text>
+  <text class="s" x="585" y="224" text-anchor="middle">對話：空白鍵逐句推進</text>
+  <text class="s" x="585" y="250" text-anchor="middle">戰鬥：方向鍵選指令，空白鍵確認</text>
+  <text class="s" x="585" y="276" text-anchor="middle">踩拍：外圈合攏時按空白鍵</text>
+  <text class="l" x="585" y="310" text-anchor="middle">選單：Esc（存檔／讀取／音量）</text>
+  <text class="l" x="585" y="334" text-anchor="middle">觸控：虛擬方向鍵・確認・Esc</text>
+
+  <!-- 3 回饋 -->
+  <rect class="box" x="860" y="130" width="260" height="230" rx="14"/>
+  <text class="h" x="990" y="168" text-anchor="middle">③ 回饋 Feedback</text>
+  <text class="s" x="990" y="198" text-anchor="middle">Perfect／Good／Miss 判定</text>
+  <text class="s" x="990" y="224" text-anchor="middle">傷害數字與連段倍率</text>
+  <text class="s" x="990" y="250" text-anchor="middle">連協計量表增減</text>
+  <text class="s" x="990" y="276" text-anchor="middle">任務提示更新、章節推進</text>
+  <text class="s" x="990" y="302" text-anchor="middle">存檔完成提示</text>
+  <text class="l" x="990" y="328" text-anchor="middle">Perfect 60ms｜Good 120ms</text>
+  <text class="l" x="990" y="348" text-anchor="middle">Miss 超過 120ms</text>
+
+  <!-- 4 結束 -->
+  <rect class="box" x="420" y="470" width="330" height="190" rx="14"/>
+  <text class="h" x="585" y="508" text-anchor="middle">④ 結束 End</text>
+  <text class="s" x="585" y="538" text-anchor="middle">結局：十二聲鐘響（真）</text>
+  <text class="s" x="585" y="564" text-anchor="middle">結局：靜雪黎明（普通）</text>
+  <text class="s" x="585" y="590" text-anchor="middle">戰敗：「鐘聲散了」面板</text>
+  <text class="l" x="585" y="620" text-anchor="middle">真結局＝擊破鐘塔魔王＋選「齊鳴」</text>
+  <text class="l" x="585" y="644" text-anchor="middle">再完成兩條以上支線</text>
+
+  <!-- 5 重玩 -->
+  <rect class="box hi" x="60" y="470" width="250" height="190" rx="14"/>
+  <text class="h" x="185" y="508" text-anchor="middle">⑤ 重玩 Replay</text>
+  <text class="s" x="185" y="540" text-anchor="middle">回到標題畫面</text>
+  <text class="s" x="185" y="566" text-anchor="middle">存檔保留，可換路線</text>
+  <text class="l" x="185" y="600" text-anchor="middle">網頁版：結局末頁按空白鍵</text>
+  <text class="l" x="185" y="622" text-anchor="middle">桌面版：關閉遊戲</text>
+
+  <!-- 箭頭 -->
+  <path class="e" d="M 310 205 L 412 205"/>
+  <text class="l" x="361" y="196" text-anchor="middle">新遊戲</text>
+
+  <path class="e" d="M 750 205 L 852 205"/>
+  <text class="l" x="801" y="196" text-anchor="middle">每次判定</text>
+
+  <!-- 回饋 → 操作（迴圈） -->
+  <path class="e" d="M 990 360 C 990 430 800 400 754 300"/>
+  <text class="l" x="912" y="404" text-anchor="middle">繼續行動</text>
+
+  <path class="e" d="M 585 360 L 585 462"/>
+  <text class="l" x="600" y="415" text-anchor="start">結局／戰敗</text>
+
+  <path class="e" d="M 420 575 L 318 575"/>
+  <text class="l" x="369" y="566" text-anchor="middle">按空白鍵</text>
+
+  <path class="e" d="M 185 470 L 185 288"/>
+  <text class="l" x="200" y="378" text-anchor="start">重新開始</text>
+
+  <!-- 戰敗重試回到操作 -->
+  <path class="er" d="M 585 470 C 585 430 505 400 472 366"/>
+  <text class="l" x="500" y="440" text-anchor="start" fill="#e08a8c">「再試一次」</text>
+
+  <text class="l" x="590" y="700" text-anchor="middle">紅色虛線＝失敗後的重試路徑：戰敗面板選「再試一次」直接回到同一場戰鬥。</text>
+  <text class="l" x="590" y="726" text-anchor="middle">資料來源：data/quests.json、data/endings.json、EndingEvaluator.gd、BattleRules.gd</text>
+</svg>
