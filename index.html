@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tempo Casing: 平安夜 — 聖誕節互動遊戲</title>
+  <meta name="description" content="一款短篇聖誕 RPG。探索雪夜小鎮、在拍子上戰鬥，走完一個平安夜。">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; height: 100%; background: #05070d; }
+    body {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      color: #e8eefc; overflow: hidden;
+    }
+    #stage { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; }
+    iframe {
+      border: 0; width: 100%; height: 100%; max-width: calc(100vh * 16 / 9);
+      aspect-ratio: 16 / 9; display: block; background: #05070d;
+    }
+    #note {
+      position: fixed; bottom: calc(8px + env(safe-area-inset-bottom)); left: 0; right: 0;
+      text-align: center; font-size: 13px; color: #7d8ea8; pointer-events: none;
+      letter-spacing: .02em;
+    }
+    #rotate {
+      display: none; position: fixed; inset: 0; align-items: center; justify-content: center;
+      background: #05070d; text-align: center; padding: 24px; z-index: 10; line-height: 1.9;
+    }
+    /* 手機直立時提示轉橫向：遊戲需要 16:9 */
+    @media (orientation: portrait) and (max-width: 820px) {
+      #rotate { display: flex; }
+    }
+    @media (max-width: 820px) { #note { font-size: 11px; } }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <iframe
+      src="game/index.html"
+      title="Tempo Casing: 平安夜"
+      allow="autoplay; fullscreen; gamepad; microphone"
+      allowfullscreen></iframe>
+  </div>
+  <div id="note">方向鍵移動與選擇 · 空白鍵互動與踩拍 · Esc 選單</div>
+  <div id="rotate">請把手機轉成橫向<br><span style="font-size:14px;color:#7d8ea8">這款遊戲需要 16:9 的畫面</span></div>
+</body>
+</html>

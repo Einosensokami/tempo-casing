@@ -1,0 +1,2 @@
+game/index.wasm -text
+*.wasm binary
