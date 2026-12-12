@@ -2,7 +2,7 @@
 
 一款短篇聖誕 RPG。所有指令都落在拍子上。
 
-**線上遊玩：** https://einosensokami.github.io/tempo-casing/
+**線上遊玩：** https://tempo.einosensokami.com/
 
 ## 這個 repo 是什麼
 

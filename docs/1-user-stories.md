@@ -1,7 +1,7 @@
 # 交件文件 1：User Story 與任務清單
 
 《Tempo Casing: 平安夜》｜組員：永恆戰神｜交件日：2027-01-30
-可玩網址：<https://einosensokami.github.io/tempo-casing/>
+可玩網址：<https://tempo.einosensokami.com/>
 
 ## 角色
 
